@@ -1,5 +1,11 @@
 # Token Radar
 
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/k-joc/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/k-joc/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
+
+Built for [Build the best token launch radar](https://make.fun/bounty/token-radar-01) on make.fun.
+
 Every pre-token protocol in DefiLlama's sealed snapshot (2026-11-14), ranked by what its
 token launch would be worth — valued at the multiple its own category's live tokens
 already trade at.
