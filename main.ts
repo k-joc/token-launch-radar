@@ -80,6 +80,13 @@ for (const name of shots) {
     process.stderr.write(`token radar: screenshots/${name}: a name is letters, digits and . _ -, 1 to 128 characters\n`);
     process.exit(1);
   }
+  // The gate refuses any image over the byte cap, so catch an oversized
+  // screenshot here with a clear message instead of writing a dossier it refuses.
+  const size = statSync(join(here, 'screenshots', name)).size;
+  if (size > SCREENSHOT_CAPS.max_bytes) {
+    process.stderr.write(`token radar: screenshots/${name} is ${size} bytes: the gate refuses images over ${SCREENSHOT_CAPS.max_bytes} bytes\n`);
+    process.exit(1);
+  }
 }
 
 // The dossier is written last: the scorer rebuilds it from this /output and compares bytes.
